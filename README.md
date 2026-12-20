@@ -61,6 +61,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Libraries for building git-native tools
 
+- [Dulwich](https://github.com/jelmer/dulwich) - Pure Python implementation of Git, usable as a library.
 - [gitoxide](https://github.com/GitoxideLabs/gitoxide) - Pure Rust implementation of Git, usable as a library for reading and writing objects and refs.
 - [go-git](https://github.com/go-git/go-git) - Extensible Git implementation in pure Go.
 - [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) - Pure JavaScript implementation of Git for Node.js and browsers.
