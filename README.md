@@ -28,8 +28,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Code review and collaboration
 
-- [git-appraise](https://github.com/google/git-appraise) - Distributed code review system that stores review requests and comments in Git notes (archived; listed for its historical importance).
 - [Gerrit NoteDb](https://gerrit-review.googlesource.com/Documentation/note-db.html) - Gerrit Code Review's storage format, which keeps review metadata such as votes and comments in Git refs alongside the code.
+- [git-appraise](https://github.com/google/git-appraise) - Distributed code review system that stores review requests and comments in Git notes (archived; listed for its historical importance).
 - [Radicle Heartwood](https://github.com/radicle-dev/heartwood) - Peer-to-peer code collaboration stack in which issues and patches are stored as Git objects and replicated between peers.
 
 ## Agent memory, sessions and provenance
@@ -53,8 +53,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 ## Data, large files and secrets
 
 - [DVC](https://github.com/treeverse/dvc) - Data and machine learning experiment versioning that keeps small metadata files in Git and the data itself in remote storage.
-- [git-crypt](https://github.com/AGWA/git-crypt) - Transparent encryption of selected files in a Git repository.
 - [Git LFS](https://github.com/git-lfs/git-lfs) - Git extension that replaces large files with pointers in the repository and stores their contents separately.
+- [git-crypt](https://github.com/AGWA/git-crypt) - Transparent encryption of selected files in a Git repository.
 - [git-secret](https://github.com/sobolevn/git-secret) - Shell tool that stores private data inside a Git repository encrypted with GPG keys.
 - [Irmin](https://github.com/mirage/irmin) - Distributed database in OCaml that follows Git's design and can use Git repositories as its storage format.
 - [Kart](https://github.com/koordinates/kart) - Distributed version control for geospatial and tabular data, built on Git.
