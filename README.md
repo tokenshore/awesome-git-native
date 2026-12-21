@@ -38,6 +38,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Git AI](https://github.com/git-ai-project/git-ai) - Git extension that records in Git notes which lines were written by AI agents, and keeps that attribution through rebases, squashes and merges.
 - [OKF Agent Memory](https://github.com/okf-memory/okf-agent-memory) - Git-native persistent memory for AI coding agents, with local search over memories stored in the repository.
 - [ownmem](https://github.com/grpcer/ownmem) - Git-native memory for AI coding agents that gives deterministic local recall to Claude Code, Codex, Cursor and others.
+- [Perenna](https://github.com/scarletkc/Perenna) - Lightweight, Git-backed permanent memory for AI agents.
 - [Vouch](https://github.com/vouchdev/vouch) - Git-native, review-gated knowledge base for AI agents in which agents propose writes and a human approves them.
 
 ## Notes, wikis and content
